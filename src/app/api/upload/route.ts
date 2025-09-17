@@ -43,6 +43,7 @@ export async function POST(req: NextRequest) {
 
           // Convert chunks to Vectors and store into MongoDB
           await MongoDBAtlasVectorSearch.fromTexts(
+            collection='Test2'
             chunks, [],
             getEmbeddingsTransformer(),
             searchArgs()
